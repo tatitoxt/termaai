@@ -8,6 +8,8 @@ A terminal AI assistant that turns natural-language requests into Bash scripts a
 them **only after** a safety pipeline: syntax check, ShellCheck, a rule-based risk analyzer,
 an optional dry-run plan, explicit confirmation, a sandbox, and an append-only audit log.
 
+**Agent skill available on Agensi**, with a tested local helper and examples. Get the [individual skill](https://www.agensi.io/skills/termaai-shell-safety-review) or all four in the [Developer Workflow Pack ($29)](https://www.agensi.io/bundles/developer-workflow-pack-4-skills).
+
 <p align="center">
   <img src="docs/demo.svg" width="880" alt="termaai explain flagging a dangerous script: 4 HIGH findings">
 </p>
